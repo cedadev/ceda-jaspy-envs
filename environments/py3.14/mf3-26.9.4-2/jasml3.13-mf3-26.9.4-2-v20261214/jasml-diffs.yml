@@ -13,7 +13,6 @@ comments:
 conda:
   exclude:
     - intake-esm
-    - libdrs
     - python
   require:
     - python=3.13
