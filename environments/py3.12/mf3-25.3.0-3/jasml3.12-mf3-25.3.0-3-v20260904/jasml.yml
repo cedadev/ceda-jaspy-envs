@@ -1,8 +1,8 @@
 # JasML environment file
 # 
-# Auto generated at Mon Jun 29 13:39:07 2026
+# Auto generated at Fri Sep  4 12:57:43 2026
 #    env file: /home/users/iwi/ceda-jaspy-envs/environments/py3.12/mf3-25.3.0-3/jaspy3.12-mf3-25.3.0-3-v20250704/core_packages.yml
-#  diffs file: /home/users/iwi/ceda-jaspy-envs/environments/py3.12/mf3-25.3.0-3/jasml3.12-mf3-25.3.0-3-v20260629/jasml-diffs.yml
+#  diffs file: /home/users/iwi/ceda-jaspy-envs/environments/py3.12/mf3-25.3.0-3/jasml3.12-mf3-25.3.0-3-v20260904/jasml-diffs.yml
 # using script: /home/users/iwi/jaspy-manager/bin/make-jasml-yml.py
 
 name: jaspy
@@ -279,7 +279,7 @@ dependencies:
       - setuptools
       - soundfile
       - statsmodels
-      - tensorflow
+      - tensorflow[and-cuda]
       - timm
       - tokenizers
       - torch

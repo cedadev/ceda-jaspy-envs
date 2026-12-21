@@ -61,7 +61,7 @@ pip:
     - setuptools
     - soundfile
     - statsmodels
-    - tensorflow
+    - tensorflow[and-cuda]
     - timm
     - tokenizers
     - torch
